@@ -1,0 +1,5 @@
+Java Programming|Learn Java programming, methods, classes, and object-oriented programming.
+Computer Science|Explore algorithms, data structures, software development, and computer systems.
+Study Skills|Discover effective study habits, time management, and exam preparation strategies.
+Java File Handling|Learn how Java reads and writes files using Scanner, FileReader, and PrintWriter.
+Software Development|Understand software design, testing, debugging, and application development.
